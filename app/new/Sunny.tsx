@@ -72,10 +72,10 @@ export default function SunnyFieldScene() {
       <Canvas
         camera={{ position: [0, 2, 20], fov: 50 }}
         shadows
-        onCreated={({ scene }) => {
-          scene.background = new THREE.Color("#87CEEB");
-          scene.fog = new THREE.Fog("#87CEEB", 10, 50);
-        }}
+        // onCreated={({ scene }) => {
+        //   scene.background = new THREE.Color("#87CEEB");
+        //   scene.fog = new THREE.Fog("#87CEEB", 10, 50);
+        // }}
       >
         <ambientLight intensity={0.4} color="#ffffff" />
         <directionalLight
